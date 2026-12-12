@@ -47,6 +47,7 @@ HTTP(S), SOCKS5 and UDP describe protocols; they do not prove the source IP is r
 
 | Provider | Public price read | Conditions | Buying read |
 |---|---:|---|---|
+| [LegacyStore](https://legacystore.store/en) | $0.50???0.80/GB by volume | Prepaid traffic does not expire; crypto checkout; DataCenter also available | Low-cost PAYG entry; verify tier at checkout |
 | [Evomi](https://evomi.com/pricing) | $49/month for 100 GB; PAYG $0.99/GB from 15 GB | PAYG does not expire; monthly plan is a commitment | Strong value when usage is regular; do not use $0.49/GB for a 5 GB order |
 | [SocksNode](https://socksnode.com/en/pricing) | 5 GB $4.50; 10 GB $8.50; 100 GB $73 | Prepaid traffic does not expire; volume rates go lower | Good for small tests and uneven usage |
 | [DataImpulse](https://dataimpulse.com/) | $1/GB | Public page advertises PAYG/no expiry; confirm top-up terms | Simple price; verify target and protocol restrictions |
@@ -70,6 +71,7 @@ HTTP(S), SOCKS5 and UDP describe protocols; they do not prove the source IP is r
 
 | Provider | Datacenter | ISP/static | Mobile |
 |---|---:|---:|---:|
+| [LegacyStore](https://legacystore.store/en) | $0.30???0.50/GB by volume | ??? | ??? |
 | [Evomi](https://evomi.com/pricing) | $0.45/GB PAYG; $0.30/GB at volume | Static residential from $1/IP shared | $3.98/GB PAYG; from $2.20/GB at volume |
 | [SocksNode](https://socksnode.com/en/pricing) | $0.66/GB small pack; from $0.29/GB at 10 TB | Static DC from $0.72/month; ISP menu from $2.32/month | $2.60/GB at 100 GB; from $2.30/GB at high volume |
 | [DataImpulse](https://dataimpulse.com/) | $0.50/GB | — | $2/GB |
