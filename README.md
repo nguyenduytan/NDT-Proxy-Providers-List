@@ -116,6 +116,7 @@ The following providers are useful research candidates. Presence in this table i
 | BestProxy | [bestproxy.com](https://bestproxy.com/) | Verify expiry and minimum |
 | CyberYozh | [cyberyozh.com](https://cyberyozh.com/) | Confirm proxy type |
 | Floppydata | [floppydata.com](https://floppydata.com/) | Product page reviewed; pricing configuration pending |
+| FlashIP | [flaship.com](https://www.flaship.com/) | Static residential, static datacenter, dynamic residential and dynamic mobile proxies; 195+ countries and regions, 90M+ exclusive IPs |
 | FlyProxy | [flyproxy.com](https://www.flyproxy.com/) | Verify current plan |
 | GonzoProxy | [gonzoproxy.com](https://gonzoproxy.com/) | Check unlimited conditions |
 | HypeProxy | [hypeproxy.io](https://hypeproxy.io/) | Verify inventory and rental period |
